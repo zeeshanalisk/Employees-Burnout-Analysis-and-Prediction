@@ -1,9 +1,5 @@
 # Employee Burnout Analysis and Prediction
 
-**Programme:** VOIS for Tech · AICTE–TIRTC AI/ML · DIY Project 4  
-**Prepared by:** Zeeshan Ali Sheikh  
-**Submission pack:** December 2026
-
 ## Project objective
 
 Build a supervised regression model that estimates the supplied dataset's `Burn Rate` target on a continuous 0–1 scale, identify the most useful predictive signals, and translate the findings into supportive workplace recommendations. The project follows the supplied Employee Burnout Analysis and Prediction brief and uses the programme-provided workbook.
@@ -11,11 +7,9 @@ Build a supervised regression model that estimates the supplied dataset's `Burn 
 ## Package contents
 
 - `Employee_Burnout_Analysis.ipynb` — main Jupyter notebook; run from the first cell to the last.
-- `Employee_Burnout_Analysis_Presentation.pptx` — final presentation based on the supplied VOIS/TIRTC template.
 - `data/Workforce Wellness Analytics.xlsx` — the supplied dataset copy used by the notebook.
 - `outputs/` — evaluation metrics, cross-validation results, permutation-importance table, fitted model pipeline, and charts used in the presentation.
 - `requirements.txt` — Python packages needed to run the notebook.
-- `SUBMISSION_CHECKLIST.md` — final portal and repository actions.
 - `RESULTS_SUMMARY.md` — concise numerical results and interpretation.
 
 ## Run the notebook
@@ -36,7 +30,7 @@ Build a supervised regression model that estimates the supplied dataset's `Burn 
 
 5. Open `Employee_Burnout_Analysis.ipynb` and run all cells from top to bottom.
 
-The notebook looks for the workbook in `data/Workforce Wellness Analytics.xlsx` first. It creates or updates the `outputs/` folder as it runs.
+The notebook looks for the workbook in `data/Workforce Wellness Analytics.csv` first. It creates or updates the `outputs/` folder as it runs.
 
 ## Modelling approach
 
@@ -54,8 +48,6 @@ The notebook looks for the workbook in `data/Workforce Wellness Analytics.xlsx` 
 
 The analysis uses a fixed random seed (`42`) for the train/test split, cross-validation and randomized search. The notebook saves the fitted pipeline and result files under `outputs/`.
 
-**Repository URL:** add the actual public GitHub repository URL after creating and publishing the repository. Do not replace this with an invented URL. Before publishing the workbook, check the programme's data-sharing terms; do not place employee-level data in a public repository unless its public redistribution is explicitly permitted. The notebook can be kept reproducible by placing the authorised workbook copy in the expected `data/` folder.
-
 ## Responsible use
 
-This model is an exploratory support tool for aggregate workplace wellbeing analysis. Predictions must not be used to punish, rank, screen, dismiss, or make automated employment decisions about individuals. The observed feature relationships are not causal findings.
+This model is an exploratory support tool for aggregate workplace wellbeing analysis. Predictions must not be used to punish, rank, screen, dismiss or make automated employment decisions about individuals. The observed feature relationships are not causal findings.
