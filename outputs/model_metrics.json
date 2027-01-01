@@ -1,0 +1,19 @@
+{
+  "Selected model": "Histogram gradient boosting",
+  "Test MAE": 0.047103849053241886,
+  "Test RMSE": 0.060001175676027196,
+  "Test R2": 0.9054793673730275,
+  "Mean-baseline test MAE": 0.1574453363050142,
+  "Tuning CV RMSE": 0.060848595769510995,
+  "Best parameters": {
+    "model__max_leaf_nodes": 31,
+    "model__max_iter": 150,
+    "model__learning_rate": 0.06,
+    "model__l2_regularization": 1
+  },
+  "Rows in original dataset": 22750,
+  "Rows used for supervised learning": 21626,
+  "Rows with missing target excluded": 1124,
+  "Date of joining minimum": "2008-01-01",
+  "Date of joining maximum": "2008-12-31"
+}
